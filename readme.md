@@ -21,6 +21,7 @@ https://diylglflb3mlc.cloudfront.net
 - Implement basic cloud security and cost management.
 
 ## Architecture
+![AWS Architecture](architecture.png)
 
 ```text
           Internet Users
