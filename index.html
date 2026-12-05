@@ -1,0 +1,230 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Manikanta.n - Cloud Portfolio</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #0f172a;
+            color: #ffffff;
+            line-height: 1.6;
+        }
+
+        nav {
+            background-color: #1e293b;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 10px;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        header {
+            text-align: center;
+            padding: 80px 20px;
+            background-color: #111c32;
+        }
+
+        header h1 {
+            font-size: 42px;
+            margin-bottom: 10px;
+        }
+
+        h2 {
+            color: #38bdf8;
+        }
+
+        .button {
+            display: inline-block;
+            background-color: #38bdf8;
+            color: #0f172a;
+            padding: 12px 24px;
+            text-decoration: none;
+            border-radius: 6px;
+            font-weight: bold;
+        }
+
+        section {
+            max-width: 1100px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        .skills span {
+            display: inline-block;
+            background-color: #1e293b;
+            padding: 10px 18px;
+            margin: 5px;
+            border-radius: 6px;
+        }
+
+        .projects {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background-color: #1e293b;
+            padding: 25px;
+            border-radius: 10px;
+            border: 1px solid #334155;
+        }
+
+        .card:hover {
+            border-color: #38bdf8;
+        }
+
+        .status {
+            color: #94a3b8;
+            font-size: 12px;
+        }
+
+        .active {
+            color: #4ade80;
+        }
+
+        footer {
+            background-color: #1e293b;
+            text-align: center;
+            padding: 25px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+    </nav>
+
+    <header id="home">
+        <p>CSE STUDENT | CLOUD ENTHUSIAST</p>
+
+        <h1>Hi, I'm Manikanta</h1>
+
+        <h2>Aspiring Cloud and DevOps Engineer</h2>
+
+        <p>
+            Learning to build secure, scalable and
+            automated cloud infrastructure.
+        </p>
+
+        <a href="#projects" class="button">
+            Explore My Projects
+        </a>
+    </header>
+
+    <section id="about">
+        <h2>About Me</h2>
+
+        <p>
+            I am a Computer Science Engineering student
+            interested in cloud computing, DevOps,
+            programming and infrastructure automation.
+            I am developing practical skills through
+            hands-on AWS projects.
+        </p>
+    </section>
+
+    <section id="skills">
+        <h2>Skills and Technologies</h2>
+
+        <div class="skills">
+            <span>C</span>
+            <span>Python</span>
+            <span>Java</span>
+            <span>SQL</span>
+            <span>AWS</span>
+            <span>Linux</span>
+            <span>GitHub</span>
+            <span>Terraform</span>
+        </div>
+    </section>
+
+    <section id="projects">
+        <h2>Cloud and DevOps Projects</h2>
+
+        <div class="projects">
+
+            <div class="card">
+                <p class="status active">IN PROGRESS</p>
+                <h3>01. Static Website Hosting</h3>
+                <p>
+                    Secure website hosting using
+                    Amazon S3, CloudFront, HTTPS and DNS.
+                </p>
+            </div>
+
+            <div class="card">
+                <p class="status">PLANNED</p>
+                <h3>02. Secure EC2 Instance</h3>
+                <p>
+                    Private EC2 instance with secure
+                    access through AWS Systems Manager.
+                </p>
+            </div>
+
+            <div class="card">
+                <p class="status">PLANNED</p>
+                <h3>03. Cloud Cost Optimization</h3>
+                <p>
+                    AWS budget alerts and automatic
+                    resource shutdown.
+                </p>
+            </div>
+
+            <div class="card">
+                <p class="status">PLANNED</p>
+                <h3>04. Secrets-Free Application</h3>
+                <p>
+                    Secure credential management using
+                    Secrets Manager and IAM roles.
+                </p>
+            </div>
+
+            <div class="card">
+                <p class="status">PLANNED</p>
+                <h3>05. Terraform CI/CD Pipeline</h3>
+                <p>
+                    Infrastructure automation using
+                    Terraform, GitHub Actions and OIDC.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>
+            &copy; <span id="year"></span> Manikanta
+        </p>
+        <p>Cloud and DevOps Portfolio</p>
+    </footer>
+
+    <script>
+        document.getElementById("year").textContent =
+            new Date().getFullYear();
+    </script>
+
+</body>
+</html>
