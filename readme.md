@@ -118,6 +118,31 @@ aws-secure-static-website/
 
 ## Key Learnings
 
+
+## Project Screenshots
+
+### 1. Live Portfolio Website
+![Live Website](screenshots/live-website.webp)
+
+### 2. S3 Block Public Access
+![S3 Permissions](screenshots/s3-permissions.webp)
+
+### 3. CloudFront Configuration
+![CloudFront Configuration](screenshots/cloudfront-config.webp)
+
+### 4. Origin Access Control
+![OAC](screenshots/origin-access-control.webp)
+
+### 5. S3 Bucket Policy
+![Bucket Policy](screenshots/bucket-policy.webp)
+
+### 6. Direct S3 Access Denied
+![Access Denied](screenshots/access-denied.webp)
+
+
+
+## Project Screenshots
+
 - AWS cloud infrastructure fundamentals.
 - Secure static website deployment.
 - Content Delivery Network concepts.
