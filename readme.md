@@ -82,12 +82,19 @@ https://diylglflb3mlc.cloudfront.net
 
 ## Testing Results
 
+
+## Testing Results
+
 | Test | Result |
 |---|---|
 | CloudFront HTTPS access | Passed |
 | HTTP to HTTPS redirection | Passed |
-| Direct public S3 access blocked | Passed |
-| OAC and bucket policy inspection | Pending |
+| Direct S3 object access blocked | Passed |
+| S3 Block Public Access | Verified |
+| Origin Access Control | Verified |
+| S3 bucket policy restriction | Verified |
+
+
 
 ## AWS Configuration
 
